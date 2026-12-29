@@ -1,0 +1,18 @@
+{
+  "patience": 10,
+  "folds": 10,
+  "total_test_epochs": 8889,
+  "pooled_accuracy": 0.785690178872764,
+  "pooled_macro_f1": 0.7734724914388861,
+  "pooled_kappa": 0.7257267658542903,
+  "mean_subject_accuracy": 0.7855324738149383,
+  "sd_subject_accuracy_population": 0.05139567819186762,
+  "mean_subject_macro_f1": 0.7541568873762059,
+  "sd_subject_macro_f1_population": 0.0525348041783341,
+  "mean_subject_kappa": 0.7175528360763617,
+  "sd_subject_kappa_population": 0.0664297149901969,
+  "model": "CNN encoder + bidirectional GRU over five epochs",
+  "protocol": "8 train subjects, 1 validation, 1 held-out test",
+  "boundary_handling": "Edge epochs repeated within each subject",
+  "normalization": "Training-subject channel statistics only"
+}
